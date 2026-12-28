@@ -26,8 +26,9 @@ Just put a CR2032 Battery in it and use the switch to turn it off and on.
 # Miscellaneous
 
 ### AI Disclosure
-No ai was used.
-(100% human made)
+Nearly no ai was used.
+(99% human made)
+I used copilot to bring the pictures into the right places of the readme.
 
 ### Credits
 i got the svg shape from ***nilicons*** https://www.svgrepo.com/svg/335252/star-solid
