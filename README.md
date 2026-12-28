@@ -1,2 +1,29 @@
 # STAR-PCB
 A little PCB Keychain with the shape of a star
+
+## What's in the repository?
+
+- A KiCad Schematic File
+- A KiCad PCB File
+- All gerber files you need to get it manufactured
+
+## How to use the PCB?
+
+Just put a CR2032 Battery in it and use the switch to turn it off and on.
+
+## What are the features of this PCB?
+
+- It is a cool gift and can perfectly used as a keychain
+- It has a pulsating light effects
+- It can be turned on and off via a switch
+- It looks cool and like a star
+
+
+# Miscellaneous
+
+### AI Disclosure
+No ai was used.
+(100% human made)
+
+### Credits
+i got the svg shape from ***nilicons*** https://www.svgrepo.com/svg/335252/star-solid
