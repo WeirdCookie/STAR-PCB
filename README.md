@@ -4,7 +4,11 @@ A little PCB Keychain with the shape of a star
 ## What's in the repository?
 
 - A KiCad Schematic File
+
+  ![Schematic](PCB_1_Stern.svg)
 - A KiCad PCB File
+
+  ![PCB](PCB_1_Stern-Edge_Cuts.svg)
 - All gerber files you need to get it manufactured
 
 ## How to use the PCB?
